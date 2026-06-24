@@ -1,0 +1,9 @@
+[submodule "SC_Web"]
+	path = SC_Web
+	url = https://github.com/Priscillia-B/SC_Web
+[submodule "SC_Mobile"]
+	path = SC_Mobile
+	url = https://github.com/Priscillia-B/SC_Mobile
+[submodule "SC_Windows"]
+	path = SC_Windows
+	url = https://github.com/Priscillia-B/SC_Windows
