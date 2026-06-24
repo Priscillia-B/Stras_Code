@@ -7,3 +7,6 @@
 [submodule "SC_Windows"]
 	path = SC_Windows
 	url = https://github.com/Priscillia-B/SC_Windows
+[submodule "SC_Back"]
+	path = SC_Back
+	url = https://github.com/Priscillia-B/SC_Back
